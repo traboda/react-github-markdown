@@ -1,0 +1,28 @@
+import { ArgTypes, Meta, Primary, Title } from '@storybook/addon-docs/blocks';
+
+import * as MarkdownViewerStories from './MarkdownViewer.stories';
+
+<Meta title="User Inputs/Markdown Viewer" of={MarkdownViewerStories} />
+
+<Title>Markdown Viewer</Title>
+
+```tsx
+import { MarkdownViewer } from 'react-github-markdown';
+```
+
+A GitHub-flavored markdown viewer built on top of `@primer/react` drafts. Renders markdown
+content with syntax highlighting, footnotes, and GitHub-style theming.
+
+<Primary />
+
+## Props
+
+| Prop | Type | Default | Description |
+|------|------|---------|-------------|
+| `value` | `string` | — | The markdown content to render |
+| `isDarkTheme` | `boolean` | — | Whether to use dark theme |
+| `openLinksInNewTab` | `boolean` | `false` | Open links in a new browser tab |
+
+## API
+
+<ArgTypes />
