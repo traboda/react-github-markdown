@@ -1,14 +1,14 @@
 import React, { useEffect, useState } from 'react';
-import { MarkdownViewer as PrimerMarkdownViewer } from '@primer/react/drafts';
 import { ThemeProvider } from '@primer/react';
+import { MarkdownViewer as PrimerMarkdownViewer } from '@primer/react/drafts';
 
-import markdownToHTML from '../utils/markdownToHTML';
 import WithSyntaxHighlighting from '../utils/WithSyntaxHighlighting';
+import markdownToHTML from '../utils/markdownToHTML';
 
 export type MarkdownViewerProps = {
-  value: string,
-  isDarkTheme: boolean,
-  openLinksInNewTab?: boolean,
+  value: string;
+  isDarkTheme: boolean;
+  openLinksInNewTab?: boolean;
 };
 
 const MarkdownViewer = (props: MarkdownViewerProps) => {
@@ -19,15 +19,15 @@ const MarkdownViewer = (props: MarkdownViewerProps) => {
   }, [props.value]);
 
   return (
-      <ThemeProvider colorMode={props.isDarkTheme ? 'dark' : 'light'}>
-          <WithSyntaxHighlighting isDarkTheme={props.isDarkTheme}>
-                  <PrimerMarkdownViewer
-                      loading={content === null}
-                      openLinksInNewTab={props?.openLinksInNewTab}
-                      dangerousRenderedHTML={{ __html: content || '' }}
-                  />
-          </WithSyntaxHighlighting>
-      </ThemeProvider>
+    <ThemeProvider colorMode={props.isDarkTheme ? 'dark' : 'light'}>
+      <WithSyntaxHighlighting isDarkTheme={props.isDarkTheme}>
+        <PrimerMarkdownViewer
+          loading={content === null}
+          openLinksInNewTab={props?.openLinksInNewTab}
+          dangerousRenderedHTML={{ __html: content || '' }}
+        />
+      </WithSyntaxHighlighting>
+    </ThemeProvider>
   );
 };
 

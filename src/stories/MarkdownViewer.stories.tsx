@@ -17,9 +17,7 @@ const meta: Meta<typeof MarkdownViewer> = {
 export default meta;
 
 const Template: StoryFn<MarkdownViewerProps> = (args) => {
-  return (
-      <MarkdownViewer {...args} isDarkTheme={useDarkMode()} />
-  );
+  return <MarkdownViewer {...args} isDarkTheme={useDarkMode()} />;
 };
 
 export const Default = Template.bind({});

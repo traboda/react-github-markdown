@@ -1,7 +1,7 @@
 import clsx from 'clsx';
+import hljs from 'highlight.js';
 import MarkdownIt from 'markdown-it';
 import MarkdownItFootnote from 'markdown-it-footnote';
-import hljs from 'highlight.js';
 
 import style from '../style.module.scss';
 
@@ -14,7 +14,9 @@ const md = new MarkdownIt({
     if (lang && hljs.getLanguage(lang)) {
       try {
         return hljs.highlight(str, { language: lang }).value;
-      } catch (_) {}
+      } catch (_) {
+        // highlight.js may fail on malformed code blocks
+      }
     }
 
     return '';

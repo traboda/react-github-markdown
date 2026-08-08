@@ -20,9 +20,7 @@ const Template: StoryFn<MarkdownEditorProps> = (args) => {
   const [value, onChange] = useState(args.value);
   const isDarkTheme = useDarkMode();
 
-  return (
-      <MarkdownEditor {...args} value={value} isDarkTheme={isDarkTheme} onChange={onChange} />
-  );
+  return <MarkdownEditor {...args} value={value} isDarkTheme={isDarkTheme} onChange={onChange} />;
 };
 
 export const Default = Template.bind({});
