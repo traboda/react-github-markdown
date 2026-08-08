@@ -1,7 +1,9 @@
 import styled from 'styled-components';
 
 export default styled.div<{ isDarkTheme: boolean }>`
-  ${({ isDarkTheme }) => isDarkTheme ? `
+  ${({ isDarkTheme }) =>
+    isDarkTheme
+      ? `
     .hljs {
       color: #abb2bf;
       background: #282c34;
@@ -76,7 +78,8 @@ export default styled.div<{ isDarkTheme: boolean }>`
     .hljs-link {
       text-decoration: underline;
     }
-  ` : `
+  `
+      : `
     .hljs {
       color: #383a42;
       background: #fafafa;

@@ -1,12 +1,12 @@
 import React from 'react';
-import { Meta, Story } from '@storybook/react';
-import { useDarkMode } from 'storybook-dark-mode';
 
-import { MarkdownViewer } from '../index';
+import type { Meta, StoryFn } from '@storybook/react-vite';
+
+import { MarkdownViewer, MarkdownViewerProps } from '../index';
 
 import { dummyMarkdown } from './content';
 
-const meta: Meta = {
+const meta: Meta<typeof MarkdownViewer> = {
   title: 'User Inputs/Markdown Viewer',
   component: MarkdownViewer,
   parameters: {
@@ -16,10 +16,8 @@ const meta: Meta = {
 
 export default meta;
 
-const Template: Story = args => {
-  return ( // @ts-ignore
-      <MarkdownViewer {...args} isDarkTheme={useDarkMode()} />
-  );
+const Template: StoryFn<MarkdownViewerProps> = (args) => {
+  return <MarkdownViewer {...args} />;
 };
 
 export const Default = Template.bind({});

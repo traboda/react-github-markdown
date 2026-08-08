@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
-import { Meta, Story } from '@storybook/react';
-import { useDarkMode } from 'storybook-dark-mode';
 
-import { MarkdownEditor } from '../index';
+import type { Meta, StoryFn } from '@storybook/react-vite';
+
+import { MarkdownEditor, MarkdownEditorProps } from '../index';
 
 import { dummyMarkdown } from './content';
 
-const meta: Meta = {
+const meta: Meta<typeof MarkdownEditor> = {
   title: 'User Inputs/Markdown Editor',
   component: MarkdownEditor,
   parameters: {
@@ -16,13 +16,10 @@ const meta: Meta = {
 
 export default meta;
 
-const Template: Story = args => {
+const Template: StoryFn<MarkdownEditorProps> = (args) => {
   const [value, onChange] = useState(args.value);
-  const isDarkTheme = useDarkMode();
 
-  return ( // @ts-ignore
-      <MarkdownEditor {...args} value={value} isDarkTheme={isDarkTheme} onChange={onChange} />
-  );
+  return <MarkdownEditor {...args} value={value} onChange={onChange} />;
 };
 
 export const Default = Template.bind({});

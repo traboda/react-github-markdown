@@ -1,0 +1,43 @@
+import { ArgTypes, Meta, Primary, Title } from '@storybook/addon-docs/blocks';
+
+import * as MarkdownEditorStories from './MarkdownEditor.stories';
+
+<Meta title="User Inputs/Markdown Editor" of={MarkdownEditorStories} />
+
+<Title>Markdown Editor</Title>
+
+```tsx
+import { MarkdownEditor } from 'react-github-markdown';
+```
+
+A GitHub-flavored markdown editor built on top of `@primer/react` drafts. Supports live preview,
+syntax highlighting, emoji suggestions, file uploads, and a customizable toolbar.
+
+<Primary />
+
+## Props
+
+| Prop                     | Type                                   | Default  | Description                     |
+| ------------------------ | -------------------------------------- | -------- | ------------------------------- |
+| `value`                  | `string`                               | —        | The markdown content            |
+| `onChange`               | `(newMarkdown: string) => void`        | —        | Callback when content changes   |
+| `isDarkTheme`            | `boolean`                              | —        | Whether to use dark theme       |
+| `label`                  | `string`                               | —        | Optional label above the editor |
+| `name`                   | `string`                               | —        | HTML name attribute             |
+| `isRequired`             | `boolean`                              | `false`  | Mark the field as required      |
+| `isDisabled`             | `boolean`                              | `false`  | Disable the editor              |
+| `placeholder`            | `string`                               | —        | Placeholder text                |
+| `enableEmojiSuggestions` | `boolean`                              | `false`  | Enable emoji autocomplete       |
+| `viewMode`               | `'preview' \| 'edit'`                  | `'edit'` | Initial view mode               |
+| `monospace`              | `boolean`                              | `false`  | Use monospace font              |
+| `fullHeight`             | `boolean`                              | `false`  | Expand editor to full height    |
+| `minLines`               | `number`                               | `5`      | Minimum editor height in lines  |
+| `maxLines`               | `number`                               | `20`     | Maximum editor height in lines  |
+| `onUploadFile`           | `(file: File) => Promise<{url, file}>` | —        | File upload handler             |
+| `maxLength`              | `number`                               | —        | Maximum character length        |
+| `acceptedFileTypes`      | `FileType[]`                           | —        | Accepted file types for upload  |
+| `toolbarButtons`         | `ToolbarButton[]`                      | all      | Toolbar buttons to display      |
+
+## API
+
+<ArgTypes />
