@@ -16,7 +16,7 @@ const MarkdownViewer = (props: MarkdownViewerProps) => {
 
   useEffect(() => {
     setContent(markdownToHTML(props.value || '', props.isDarkTheme));
-  }, [props.value]);
+  }, [props.value, props.isDarkTheme]);
 
   return (
     <ThemeProvider colorMode={props.isDarkTheme ? 'dark' : 'light'}>
