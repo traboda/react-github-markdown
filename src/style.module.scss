@@ -1,7 +1,15 @@
 .label {
-  @apply tracking-wide text-sm font-semibold opacity-70 block;
+  letter-spacing: 0.05em;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  opacity: 0.7;
+  display: block;
   .required {
-    @apply ml-1 text-red-500 text-sm;
+    margin-left: 0.25rem;
+    color: #ef4444;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
   }
 }
 

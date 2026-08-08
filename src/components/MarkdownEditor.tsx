@@ -1,7 +1,7 @@
 import React from 'react';
-import { SSRProvider, ThemeProvider } from '@primer/react';
+import { ThemeProvider } from '@primer/react';
 import { MarkdownEditor as PrimerMarkdownEditor } from '@primer/react/drafts';
-import { FileType } from '@primer/react/lib-esm/drafts/hooks/useUnifiedFileSelect';
+import type { FileType } from '@primer/react/lib-esm/drafts/hooks/useUnifiedFileSelect';
 
 import WithSyntaxHighlighting from '../utils/WithSyntaxHighlighting';
 import markdownToHTML from '../utils/markdownToHTML';
@@ -41,7 +41,6 @@ const MarkdownEditor = (props: MarkdownEditorProps) => {
   return (
       <ThemeProvider colorMode={props.isDarkTheme ? 'dark' : 'light'}>
           <WithSyntaxHighlighting isDarkTheme={props.isDarkTheme}>
-              <SSRProvider>
                   <PrimerMarkdownEditor
                       {...props}
                       name={props.name}
@@ -74,7 +73,6 @@ const MarkdownEditor = (props: MarkdownEditorProps) => {
                           <ToolbarButtons buttons={props.toolbarButtons ?? undefined} />
                       </PrimerMarkdownEditor.Toolbar>
                   </PrimerMarkdownEditor>
-              </SSRProvider>
           </WithSyntaxHighlighting>
       </ThemeProvider>
   );
