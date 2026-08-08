@@ -21,10 +21,10 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      
+
       - name: Install modules
         run: npm install
-      
+
       - name: Run ESLint
         run: npm run lint
 
@@ -45,7 +45,7 @@ jobs:
 
       - name: Run Prettier
         run: npm run format-check
-  
+
   typescript:
     runs-on: ubuntu-latest
     steps:
@@ -60,7 +60,7 @@ jobs:
 
       - name: Install modules
         run: npm install
-        
+
       - name: Run Type checks
         run: npm run type-check
 
@@ -81,7 +81,7 @@ jobs:
 
       - name: Build
         run: npm run build
-  
+
   storybook:
     runs-on: ubuntu-latest
     steps:

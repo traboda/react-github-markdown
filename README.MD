@@ -27,6 +27,7 @@ npm install react-github-markdown
 
 ```jsx
 import React from 'react';
+
 import { MarkdownEditor, MarkdownViewer } from 'react-github-markdown';
 
 const App = () => {
@@ -34,10 +35,7 @@ const App = () => {
 
   return (
     <div>
-      <MarkdownEditor
-        value={markdown}
-        onChange={setMarkdown}
-      />
+      <MarkdownEditor value={markdown} onChange={setMarkdown} />
       <MarkdownViewer markdown={markdown} />
     </div>
   );
@@ -45,7 +43,9 @@ const App = () => {
 ```
 
 ### Credits
+
 This project uses -
-- MarkdownEditor & MarkdownViewer components  from [GitHub's Primer React](https://primer.style/react/) Library.
+
+- MarkdownEditor & MarkdownViewer components from [GitHub's Primer React](https://primer.style/react/) Library.
   Checkout, and contribute to [Primer React Repository](https://github.com/primer/react).
 - Markdown styling is imported from [sindresorhus/github-markdown-css](https://github.com/sindresorhus/github-markdown-css)

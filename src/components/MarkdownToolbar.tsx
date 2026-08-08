@@ -1,5 +1,6 @@
 import React from 'react';
 import { useContext } from 'react';
+
 import { isMacOS } from '@primer/behaviors/utils';
 import {
   BoldIcon,

@@ -17,26 +17,26 @@ syntax highlighting, emoji suggestions, file uploads, and a customizable toolbar
 
 ## Props
 
-| Prop | Type | Default | Description |
-|------|------|---------|-------------|
-| `value` | `string` | — | The markdown content |
-| `onChange` | `(newMarkdown: string) => void` | — | Callback when content changes |
-| `isDarkTheme` | `boolean` | — | Whether to use dark theme |
-| `label` | `string` | — | Optional label above the editor |
-| `name` | `string` | — | HTML name attribute |
-| `isRequired` | `boolean` | `false` | Mark the field as required |
-| `isDisabled` | `boolean` | `false` | Disable the editor |
-| `placeholder` | `string` | — | Placeholder text |
-| `enableEmojiSuggestions` | `boolean` | `false` | Enable emoji autocomplete |
-| `viewMode` | `'preview' \| 'edit'` | `'edit'` | Initial view mode |
-| `monospace` | `boolean` | `false` | Use monospace font |
-| `fullHeight` | `boolean` | `false` | Expand editor to full height |
-| `minLines` | `number` | `5` | Minimum editor height in lines |
-| `maxLines` | `number` | `20` | Maximum editor height in lines |
-| `onUploadFile` | `(file: File) => Promise<{url, file}>` | — | File upload handler |
-| `maxLength` | `number` | — | Maximum character length |
-| `acceptedFileTypes` | `FileType[]` | — | Accepted file types for upload |
-| `toolbarButtons` | `ToolbarButton[]` | all | Toolbar buttons to display |
+| Prop                     | Type                                   | Default  | Description                     |
+| ------------------------ | -------------------------------------- | -------- | ------------------------------- |
+| `value`                  | `string`                               | —        | The markdown content            |
+| `onChange`               | `(newMarkdown: string) => void`        | —        | Callback when content changes   |
+| `isDarkTheme`            | `boolean`                              | —        | Whether to use dark theme       |
+| `label`                  | `string`                               | —        | Optional label above the editor |
+| `name`                   | `string`                               | —        | HTML name attribute             |
+| `isRequired`             | `boolean`                              | `false`  | Mark the field as required      |
+| `isDisabled`             | `boolean`                              | `false`  | Disable the editor              |
+| `placeholder`            | `string`                               | —        | Placeholder text                |
+| `enableEmojiSuggestions` | `boolean`                              | `false`  | Enable emoji autocomplete       |
+| `viewMode`               | `'preview' \| 'edit'`                  | `'edit'` | Initial view mode               |
+| `monospace`              | `boolean`                              | `false`  | Use monospace font              |
+| `fullHeight`             | `boolean`                              | `false`  | Expand editor to full height    |
+| `minLines`               | `number`                               | `5`      | Minimum editor height in lines  |
+| `maxLines`               | `number`                               | `20`     | Maximum editor height in lines  |
+| `onUploadFile`           | `(file: File) => Promise<{url, file}>` | —        | File upload handler             |
+| `maxLength`              | `number`                               | —        | Maximum character length        |
+| `acceptedFileTypes`      | `FileType[]`                           | —        | Accepted file types for upload  |
+| `toolbarButtons`         | `ToolbarButton[]`                      | all      | Toolbar buttons to display      |
 
 ## API
 

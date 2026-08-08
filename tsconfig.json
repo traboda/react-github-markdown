@@ -13,6 +13,6 @@
     "rootDir": "./src",
     "outDir": "dist",
     "moduleResolution": "bundler",
-    "allowSyntheticDefaultImports": true,
+    "allowSyntheticDefaultImports": true
   }
 }

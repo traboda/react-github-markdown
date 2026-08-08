@@ -38,13 +38,6 @@ export default tseslint.config(
         { argsIgnorePattern: '^_', varsIgnorePattern: '^_' },
       ],
       'import/no-extraneous-dependencies': 'off',
-      'import/order': [
-        2,
-        {
-          groups: ['builtin', 'external', 'parent', 'sibling', 'index'],
-          'newlines-between': 'always',
-        },
-      ],
       'react/jsx-no-useless-fragment': 2,
       'react/jsx-curly-brace-presence': [2, { props: 'never', children: 'never' }],
     },
@@ -59,5 +52,5 @@ export default tseslint.config(
   eslintConfigPrettier,
   {
     ignores: ['dist/', 'node_modules/', '*.config.*', '*.cjs'],
-  },
+  }
 );
