@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import type { Meta, StoryFn } from '@storybook/react-vite';
-import { useDarkMode } from 'storybook-dark-mode';
 
 import { MarkdownEditor, MarkdownEditorProps } from '../index';
 
@@ -18,9 +17,8 @@ export default meta;
 
 const Template: StoryFn<MarkdownEditorProps> = (args) => {
   const [value, onChange] = useState(args.value);
-  const isDarkTheme = useDarkMode();
 
-  return <MarkdownEditor {...args} value={value} isDarkTheme={isDarkTheme} onChange={onChange} />;
+  return <MarkdownEditor {...args} value={value} onChange={onChange} />;
 };
 
 export const Default = Template.bind({});

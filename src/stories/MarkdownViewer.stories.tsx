@@ -1,6 +1,5 @@
 import React from 'react';
 import type { Meta, StoryFn } from '@storybook/react-vite';
-import { useDarkMode } from 'storybook-dark-mode';
 
 import { MarkdownViewer, MarkdownViewerProps } from '../index';
 
@@ -17,7 +16,7 @@ const meta: Meta<typeof MarkdownViewer> = {
 export default meta;
 
 const Template: StoryFn<MarkdownViewerProps> = (args) => {
-  return <MarkdownViewer {...args} isDarkTheme={useDarkMode()} />;
+  return <MarkdownViewer {...args} />;
 };
 
 export const Default = Template.bind({});
