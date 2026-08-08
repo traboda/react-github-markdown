@@ -6,7 +6,6 @@ import json from '@rollup/plugin-json';
 
 import dts from 'rollup-plugin-dts';
 import postcss from 'rollup-plugin-postcss';
-import nodePolyfills from 'rollup-plugin-polyfill-node';
 
 const external = [/^react/, /^react-dom/, /^@primer\/react/];
 
@@ -16,9 +15,11 @@ const sharedPlugins = [
   postcss({
     modules: true,
     minimize: true,
+    use: {
+      sass: { silenceDeprecations: ['legacy-js-api'] },
+    },
   }),
   terser(),
-  nodePolyfills(),
   json(),
 ];
 
